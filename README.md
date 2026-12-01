@@ -54,26 +54,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=krrish-sehgal&show_icons=true&rank_icon=github&theme=tokyonight">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=krrish-sehgal&show_icons=true&rank_icon=github" alt="GitHub stats"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=krrish-sehgal&layout=compact&theme=tokyonight">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=krrish-sehgal&layout=compact" alt="Top languages"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=krrish-sehgal&theme=tokyonight">
     <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=krrish-sehgal" alt="GitHub streak"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krrish-sehgal&theme=tokyonight">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krrish-sehgal" alt="Profile summary"/>
   </picture>
 </p>
 
