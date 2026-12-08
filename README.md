@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Krrish Sehgal</h1>
 
 <p align="center">
-  Founding Engineer at ElipAI (YC W25), building conversational AI for job seekers.<br/>
+  Prev Founding Engineer at ElipAI (YC W25), building conversational AI for job seekers.<br/>
   Bitcoin and open source contributor. CSE undergrad at JIIT, New Delhi.
 </p>
 
